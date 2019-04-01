@@ -1,0 +1,35 @@
+Welcome to the 2019 Python Programming(입문) 방과 후 수업!
+
+## [수업 목차]
+[1회 : 4/2] Python 이해하기 : Python의 통합개발환경 이해/기본문법(변수, 수식, 데이터형 등)<br>
+[2회 : 4/9 ] 조건문의 활용/‘매점 운영’ 프로그램 제작<br>
+[3회 : 4/16] 복잡한 조건문의 활용/‘백화점 적립금 관리’ 프로그램 제작<br>
+[4회 : 5/7] 반복문/‘369’ 프로그램 제작<br>
+[5회 : 5/14] 리스트 자료형 활용/‘스마트 냉장고’ 프로그램 제작<br>
+[6회 : 5/21] 딕셔너리 자료형 활용/‘편의점 재고 관리’ 프로그램 제작<br>
+[7회 : 5/28] python의 GUI프로그램 활용하기/위젯과 컨테이너<br>
+[8회 : 6/11] python의 GUI프로그램 활용하기/이벤트<br>
+[9회 : 6/18] 나만의 프로그램 만들기(GUI프로그램)-계획 및 제작
+[10회 : 6/25] 나만의 프로그램 만들기(GUI프로그램)-완성 및 발표
+
+## [파이썬 설치]
+
+• 기본적인 파이썬만 설치
+[https://www.python.org/](https://www.python.org/) 
+
+• 아나콘다 설치 (다양한 라이브러리를 함께 설치 : Jupyter Notebook 포함)
+[https://www.anaconda.com/](https://www.anaconda.com/)
+
+## [참고1 : 파이썬 공부를 위한 웹 사이트 소개]
+• 파이썬코딩도장 : [https://dojang.io/course/view.php?id=3](https://dojang.io/course/view.php?id=3)
+
+• 점프투파이썬 : [https://wikidocs.net/book/1](https://wikidocs.net/book/1)
+
+• 쉽게배우는파이썬기초 : [http://pythonstudy.xyz/python/basics](http://pythonstudy.xyz/python/basics)
+
+• 파이썬라이브러리 :[ https://docs.python.org/3.7/library/index.html]( https://docs.python.org/3.7/library/index.html)
+
+• 인프런-데이터과학 : [https://www.inflearn.com/course-cat/development/데이터-과학](https://www.inflearn.com/course-cat/development/데이터-과학)
+
+## [참고2 : 다양한 문제를 풀어보고 싶다면?]
+• 코드업 : [http://codeup.kr/JudgeOnline/index.php](http://codeup.kr/JudgeOnline/index.php)
