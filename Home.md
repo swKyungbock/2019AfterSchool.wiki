@@ -1,7 +1,7 @@
 ## Welcome to the 2019 Python Programming(입문) 방과 후 수업!
 
 ## [수업 목차]
-[[1회 : 4/2] Python 개발환경 이해하기/연산자, 변수, 자료형, 입력과 출력](https://github.com/swKyungbock/2019AfterSchool/wiki/1.-Python-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)<br><br>
+[[1회 : 4/2] Python 개발환경 이해하기/연산자, 변수, 자료형, 입력과 출력](https://github.com/swKyungbock/2019AfterSchool/wiki/1.-Python-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-%EC%97%B0%EC%82%B0%EC%9E%90,-%EB%B3%80%EC%88%98,-%EC%9E%90%EB%A3%8C%ED%98%95,-%EC%9E%85%EB%A0%A5%EA%B3%BC-%EC%B6%9C%EB%A0%A5)<br><br>
 [2회 : 4/9] 조건문의 활용/‘매점 운영’ 프로그램 제작<br><br>
 [3회 : 4/16] 복잡한 조건문의 활용/‘백화점 적립금 관리’ 프로그램 제작<br><br>
 [4회 : 5/7] 반복문/‘369’ 프로그램 제작<br><br>
