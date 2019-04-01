@@ -1,7 +1,7 @@
 Welcome to the 2019 Python Programming(입문) 방과 후 수업!
 
 ## [수업 목차]
-[1회 : 4/2] Python 이해하기 : Python의 통합개발환경 이해/기본문법(변수, 수식, 데이터형 등)<br><br>
+[[1회 : 4/2] Python 이해하기 : Python의 통합개발환경 이해/기본문법(변수, 수식, 데이터형 등)](https://github.com/swKyungbock/2019AfterSchool/wiki/1.-Python-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)<br><br>
 [2회 : 4/9] 조건문의 활용/‘매점 운영’ 프로그램 제작<br><br>
 [3회 : 4/16] 복잡한 조건문의 활용/‘백화점 적립금 관리’ 프로그램 제작<br><br>
 [4회 : 5/7] 반복문/‘369’ 프로그램 제작<br><br>
