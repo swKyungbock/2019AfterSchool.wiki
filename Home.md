@@ -5,7 +5,7 @@
 [[2회 : 4/9] 조건문의 활용/‘매점 운영’ 프로그램 제작](https://github.com/swKyungbock/2019AfterSchool/wiki/2.-%EC%A1%B0%EA%B1%B4%EB%AC%B8(%EB%A7%A4%EC%A0%90%EC%9A%B4%EC%98%81%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%A0%9C%EC%9E%91))<br><br>
 [[3회 : 4/16] 복잡한 조건문의 활용/‘백화점 적립금 관리’ 프로그램 제작](https://github.com/swKyungbock/2019AfterSchool/wiki/3.-%EB%B3%B5%EC%9E%A1%ED%95%9C%EC%A1%B0%EA%B1%B4%EB%AC%B8(%EB%B0%B1%ED%99%94%EC%A0%90%EC%A0%81%EB%A6%BD%EA%B8%88%EA%B4%80%EB%A6%AC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%A0%9C%EC%9E%91))<br><br>
 [[4회 : 5/14] 반복문/‘369’ 프로그램 제작](https://github.com/swKyungbock/2019AfterSchool/wiki/4.-%EB%B0%98%EB%B3%B5%EB%AC%B8-%E2%80%98369%E2%80%99-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%A0%9C%EC%9E%91)<br><br>
-[5회 : 5/21] 랜덤모듈의 활용<br><br>
+[[5회 : 5/21] 랜덤모듈의 활용](https://github.com/swKyungbock/2019AfterSchool/wiki/5.-%EB%9E%9C%EB%8D%A4-%EB%AA%A8%EB%93%88%EC%9D%98-%ED%99%9C%EC%9A%A9)<br><br>
 [6회 : 5/28] 리스트 자료형 활용/‘스마트 냉장고’ 프로그램 제작<br><br>
 [7회 : 6/4] 딕셔너리 자료형 활용/‘편의점 재고 관리’ 프로그램 제작<br><br>
 [8회 : 6/11] python의 GUI프로그램 활용하기/위젯과 컨테이너<br><br>
