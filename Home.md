@@ -11,7 +11,7 @@
 [[8회 : 6/11] python의 GUI프로그램 활용하기1](https://github.com/swKyungbock/2019AfterSchool/blob/master/08_python%EC%9D%98GUI%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0.pdf)<br><br>
 [[9회 : 6/18] python의 GUI프로그램 활용하기2](https://github.com/swKyungbock/2019AfterSchool/wiki/9.-python%EC%9D%98-GUI%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B02)<br><br>
 <del>[10회 : 6/25] 나만의 프로그램 만들기(GUI프로그램)-계획 및 제작</del><br><br>
-[기말고사 이후 : 7/16]나만의 프로그램 만들기(GUI프로그램)-완성 및 발표<br><br>
+[10회 : 7/16(기말고사이후)]나만의 프로그램 만들기(GUI프로그램)-완성 및 발표<br><br>
 
 ## [파이썬 설치]
 
